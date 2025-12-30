@@ -8,3 +8,7 @@ wheels/
 
 # Virtual environments
 .venv
+
+
+## Txts das previsões
+previsoes_megasena_*.txt
